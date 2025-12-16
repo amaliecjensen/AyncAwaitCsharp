@@ -1,0 +1,14 @@
+C:\Users\amali\Desktop\AyncAwaitCsharp\bin\Debug\net9.0\AyncAwaitCsharp.exe
+C:\Users\amali\Desktop\AyncAwaitCsharp\bin\Debug\net9.0\AyncAwaitCsharp.deps.json
+C:\Users\amali\Desktop\AyncAwaitCsharp\bin\Debug\net9.0\AyncAwaitCsharp.runtimeconfig.json
+C:\Users\amali\Desktop\AyncAwaitCsharp\bin\Debug\net9.0\AyncAwaitCsharp.dll
+C:\Users\amali\Desktop\AyncAwaitCsharp\bin\Debug\net9.0\AyncAwaitCsharp.pdb
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.AssemblyInfoInputs.cache
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.AssemblyInfo.cs
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.csproj.CoreCompileInputs.cache
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.dll
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\refint\AyncAwaitCsharp.dll
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.pdb
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\AyncAwaitCsharp.genruntimeconfig.cache
+C:\Users\amali\Desktop\AyncAwaitCsharp\obj\Debug\net9.0\ref\AyncAwaitCsharp.dll
