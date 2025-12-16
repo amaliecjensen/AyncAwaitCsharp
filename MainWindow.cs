@@ -14,17 +14,47 @@ namespace AyncAwaitCsharp
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            DownloadHtml("htto://msdn.microsoft.com");
+            //  DownloadHtml("http://msdn.microsoft.com");
+
+            var html = await GetHtmlAsync("http://msdn.microsoft.com");
+            MessageBox.Show(html.Substring(0, 10));
         }
 
-        public asyn Task DownloadHtmlAsync(string url)
+        public async Task<string> GetHtmlAsync(string url)
         {
             var webClient = new WebClient();
-            var html =await webClient.DownloadStringTaskAsync(url);
+            return await webClient.DownloadStringTaskAsync(url);
+        }
+
+
+
+        public string GetHtml(string url)
+        {
+            var webClient = new WebClient();
+            return webClient.DownloadString(url);
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        public async Task DownloadHtmlAsync(string url)
+        {
+            var webClient = new WebClient();
+            var html = await webClient.DownloadStringTaskAsync(url);
 
             using (var streamWriter = new StreamWriter(@"c:\projects\result.html"))
             {
-                streamWriter.Write(html);
+                await streamWriter.WriteAsync(html);
             }
         }
         public void DownloadHtml(string url)
