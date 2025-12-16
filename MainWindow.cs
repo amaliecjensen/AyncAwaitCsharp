@@ -17,6 +17,16 @@ namespace AyncAwaitCsharp
             DownloadHtml("htto://msdn.microsoft.com");
         }
 
+        public asyn Task DownloadHtmlAsync(string url)
+        {
+            var webClient = new WebClient();
+            var html =await webClient.DownloadStringTaskAsync(url);
+
+            using (var streamWriter = new StreamWriter(@"c:\projects\result.html"))
+            {
+                streamWriter.Write(html);
+            }
+        }
         public void DownloadHtml(string url)
         {
             var webClient = new WebClient();
