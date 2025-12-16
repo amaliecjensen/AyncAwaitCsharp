@@ -12,7 +12,7 @@ namespace AyncAwaitCsharp
             InitializeComponent();
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private async void Button_Click(object sender, RoutedEventArgs e)
         {
             //  DownloadHtml("http://msdn.microsoft.com");
 
